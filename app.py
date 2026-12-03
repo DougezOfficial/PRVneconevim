@@ -31,7 +31,7 @@ def chat():
 
     try:
         # Inicializace klienta s API klíčem
-        client = genai.Client(api_key=api_key)
+        client = genai.Client(api_key="YOUR_API_KEY")
         
         # Odeslání dotazu do Gemini 4 Hydrogen včetně systémové instrukce
         response = client.models.generate_content(
