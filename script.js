@@ -2,8 +2,8 @@
 const USE_BACKEND = true;
 
 // TADY si každý student nastaví svoje údaje (až bude backend):
-const BACKEND_URL = "https://podpora-84j0.onrender.com/chat";
-const STUDENT_ID = "Vejrostek_Jakub_4ITE";
+const BACKEND_URL = "https://PRVneconevim.onrender.com/chat";
+const STUDENT_ID = "Zezulka_4ITE";
 
 const form = document.getElementById("question-form");
 const textarea = document.getElementById("question");
